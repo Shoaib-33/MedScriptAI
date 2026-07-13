@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedScriptAI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <h1>🩺 MedScriptAI</h1>
+      <p class="subtitle">Domain-Specific Medical LLM Assistant</p>
+
+      <textarea id="question" placeholder="Ask a medical question..."></textarea>
+
+      <button onclick="sendQuestion()">Ask MedScriptAI</button>
+
+      <div id="loading" class="loading hidden">Thinking...</div>
+
+      <div class="answer-box">
+        <h3>Answer</h3>
+        <p id="answer">Your answer will appear here.</p>
+      </div>
+
+      <p class="warning">
+        ⚠️ This tool provides general medical information only. It does not replace a doctor.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

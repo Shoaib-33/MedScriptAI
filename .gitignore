@@ -1,0 +1,9 @@
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!backend/.env.example
+eval_results.jsonl
+eval_results.csv
